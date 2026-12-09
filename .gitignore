@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# Generated files
+mlruns/
+catboost_info/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.streamlit/secrets.toml
